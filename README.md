@@ -13,8 +13,8 @@ Operating System Architecture — Innotech University, Almaty. Semester reposito
 | Lab 4 — Partition, mirror, fail, recover | [labs/lab04-storage](labs/lab04-storage/) | resubmitted 21.11.2026 |
 | Lab 5 — Encoding forensics | [labs/lab05-encoding](labs/lab05-encoding/) | resubmitted 21.11.2026 |
 | Lab 6 — Processes and memory pressure | [labs/lab06-processes](labs/lab06-processes/) | 21.11.2026 |
-| Lab 7 — CLI dojo | [labs/lab07-cli-dojo](labs/lab07-cli-dojo/) | 25.11.2026 |
-| Lab 8 — Bandit 0–12 and bandit.sh | [labs/lab08-bandit](labs/lab08-bandit/) | 27.11.2026 |
+| Lab 7 — CLI dojo | [labs/lab07-cli-dojo](labs/lab07-cli-dojo/) | 06.12.2026 |
+| Lab 8 — Bandit 0–12 and bandit.sh | [labs/lab08-bandit](labs/lab08-bandit/) | --- |
 | Ticket 1 — VM build document | [tickets/ticket1-vm-build-doc](tickets/ticket1-vm-build-doc/) | updated 21.11.2026 |
 | Ticket 2 — Office spec | [tickets/ticket2-office-spec](tickets/ticket2-office-spec/) | 21.11.2026 |
 
