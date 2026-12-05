@@ -6,7 +6,7 @@ time /t
 cls
 dir /b C:\Windows\System32\net*.exe
 time /t
-dir /b C:\Windows\System32\*.dll | find /c /v ""
+dir /b C:\Windows\System32\*.dll | find /c /v "" 
 time /t
 ipconfig | findstr "IPv4 Gateway"
 time /t
