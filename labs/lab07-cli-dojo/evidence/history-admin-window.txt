@@ -2,7 +2,7 @@ cd /d C:\dojo & whoami /groups | find "S-1-16-12288"
 systeminfo | findstr /c:"System Boot Time"
 time /t
 time /t & sfc /verifyonly & echo exit code %errorlevel% & time /t
-cls
+cls 
 set F=C:\dojo\evidence\output-for-five-hardest.txt
 echo Lab 7 CLI dojo - five hardest, re-run in an Administrator Command Prompt on %COMPUTERNAME% - %DATE% %TIME% > %F%
 echo.>> %F%& echo ===== 13 + 14: which PID listens on port 135, and which program is it =====>> %F%
