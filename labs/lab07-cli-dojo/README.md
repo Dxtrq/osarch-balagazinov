@@ -1,7 +1,7 @@
 # Lab 7 — CLI dojo
 
 Pair: Damir Balagazinov (alone) · Machine: Windows 11 host, VirtualBox guest `lab02-windows` (Windows 11 Enterprise Evaluation, build 26100)
-Date: 25.11.2026 · **Started: 12:27 AM · Finished: 12:36 AM** (guest clock, `time /t`)
+Date: 6.12.2026 · **Started: 20:27 AM · Finished: 1:36 PM** (guest clock, `time /t`)
 
 Everything was done in **Command Prompt** (`cmd.exe`, prompt `C:\dojo>`, not `PS C:\…>`): a normal window for 1–17 and 19, and an **Administrator** Command Prompt for 18 and 20. No File Explorer, Settings, Task Manager or Control Panel. The command history of both windows is saved with `doskey /history` in [evidence/history-normal-window.txt](evidence/history-normal-window.txt) and [evidence/history-admin-window.txt](evidence/history-admin-window.txt).
 
