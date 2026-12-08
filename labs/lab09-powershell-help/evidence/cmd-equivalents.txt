@@ -1,6 +1,6 @@
 Lab 9 - three questions in cmd.exe on LAB02-WINDOWS, Wed 12/09/2026  1:21:56.32
 
-Microsoft Windows [Version 10.0.26300.9457]
+Microsoft Windows [Version 10.0.26300.9457] 
 
 ===== Q1 stop a service: which command? first look at the list of built-in commands =====
 C:\> help
