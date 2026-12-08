@@ -1,0 +1,51 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261209010711
+Username: LAB02-WINDOWS\dxtra
+RunAs User: LAB02-WINDOWS\dxtra
+Configuration Name: 
+Machine: LAB02-WINDOWS (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 2888
+PSVersion: 5.1.26100.9444
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9444
+BuildVersion: 10.0.26100.9444
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is \\VBoxSvr\lab09\evidence\help-session.txt
+PS C:\Users\dxtra> $PSVersionTable.PSVersion; $PSVersionTable.PSEdition; Get-Date
+
+Major  Minor  Build  Revision
+-----  -----  -----  --------
+5      1      26100  9444
+Desktop
+
+DisplayHint : DateTime
+Date        : 12/9/2026 12:00:00 AM
+Day         : 9
+DayOfWeek   : Wednesday
+DayOfYear   : 343
+Hour        : 1
+Kind        : Local
+Millisecond : 286
+Minute      : 7
+Month       : 12
+Second      : 16
+Ticks       : 639323752362866387
+TimeOfDay   : 01:07:16.2866387
+Year        : 2026
+DateTime    : Wednesday, December 9, 2026 1:07:16 AM
+
+
+
+PS C:\Users\dxtra> Update-Help -UICulture en-US -ErrorAction SilentlyContinue; "Update-Help done"
+Update-Help done
+PS C:\Users\dxtra> Stop-Transcript; where.exe pwsh; Get-ChildItem "C:\Program Files\PowerShell" -Recurse -Filter pwsh.exe -ErrorAction SilentlyContinue | Select-Object FullName
+**********************
+Windows PowerShell transcript end
+End time: 20261209011032
+**********************
