@@ -60,4 +60,4 @@ Working folder: `mkdir C:\dojo & cd /d C:\dojo & mkdir evidence` (20:27).
 
 ## AI use
 
-Claude (Anthropic) — He only provided instructions and ready-made commands. I executed all the commands myself, manually. on `cmd.exe` in `lab02-windows`.
+Claude (Anthropic) — He only provided instructions and commands. I executed all the commands myself, manually. on `cmd.exe` in `lab02-windows`.
