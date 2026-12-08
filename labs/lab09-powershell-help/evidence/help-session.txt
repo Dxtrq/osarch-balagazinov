@@ -7,7 +7,7 @@ Configuration Name:
 Machine: LAB02-WINDOWS (Microsoft Windows NT 10.0.26300.0)
 Host Application: C:\Users\dxtra\AppData\Local\Microsoft\WindowsApps\pwsh.exe -NoLogo
 Process ID: 5820
-PSVersion: 7.7.0
+PSVersion: 7.7.0 
 PSEdition: Core
 GitCommitId: 7.7.0
 OS: Microsoft Windows 10.0.26300
