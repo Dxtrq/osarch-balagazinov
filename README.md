@@ -15,6 +15,6 @@ Operating System Architecture — Innotech University, Almaty. Semester reposito
 | Lab 6 — Processes and memory pressure | [labs/lab06-processes](labs/lab06-processes/) | 21.11.2026 |
 | Lab 7 — CLI dojo | [labs/lab07-cli-dojo](labs/lab07-cli-dojo/) | 06.12.2026 |
 | Lab 8 — Bandit 0–12 and bandit.sh | [labs/lab08-bandit](labs/lab08-bandit/) | --- |
-| Lab 9 — PowerShell help scavenger hunt | [labs/lab09-powershell-help](labs/lab09-powershell-help/) | 09.12.2026 |
+| Lab 9 — PowerShell help scavenger hunt | [labs/lab09-powershell-help](labs/lab09-powershell-help/) | --- |
 | Ticket 1 — VM build document | [tickets/ticket1-vm-build-doc](tickets/ticket1-vm-build-doc/) | --- |
 | Ticket 2 — Office spec | [tickets/ticket2-office-spec](tickets/ticket2-office-spec/) | -- |
