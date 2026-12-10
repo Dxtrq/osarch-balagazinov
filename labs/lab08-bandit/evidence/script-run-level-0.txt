@@ -7,7 +7,7 @@
 PS C:\Users\damir\osarch-balagazinov> & "C:\Program Files\Git\bin\bash.exe" labs/lab08-bandit/scripts/bandit.sh 0
 Connecting to bandit0@bandit.labs.overthewire.org on port 2220 ...
                          _                     _ _ _
-                        | |__   __ _ _ __   __| (_) |_
+                        | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
                         | |_) | (_| | | | | (_| | | |_
                         |_.__/ \__,_|_| |_|\__,_|_|\__|
