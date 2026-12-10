@@ -3,7 +3,7 @@
 $ ./scripts/bandit.sh
 Error: expected exactly one argument (the level number), got 0.
 Usage: bandit.sh LEVEL
-  LEVEL  a whole number from 0 to 34, e.g. bandit.sh 5
+  LEVEL  a whole number from 0 to 34, e.g. bandit.sh 5 
 (exit status: 1)
 
 $ ./scripts/bandit.sh five
