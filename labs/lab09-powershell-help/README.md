@@ -8,7 +8,7 @@ Every command below is in the transcript [evidence/help-session.txt](evidence/he
 **Step 0 went wrong first:** `winget install --id Microsoft.PowerShell` installed 7.7.0, but `& 'C:\Program Files\PowerShell\7\pwsh.exe'` was not found (`where.exe pwsh` later showed it under `C:\Users\dxtra\AppData\Local\Microsoft\WindowsApps\`), so my first transcript and my first `Update-Help` ran in **Windows PowerShell 5.1** — see [evidence/help-session-false-start-ps51.txt](evidence/help-session-false-start-ps51.txt), where `$PSVersionTable` says `5.1 … Desktop`. `where.exe pwsh` found the real path; I started `pwsh`, checked `7.7.0 Core`, and ran `Update-Help` again there. Check that the help was installed: `(Get-Help Get-Process -Examples).examples.example.Count` → `10` examples.
 
 ---
-
+ 
 ### Q1 — stop a service
 **Answer:** `Stop-Service`; its parameter **`-Force`** — *"Forces the cmdlet to stop a service even if that service has dependent services."*
 **Path:** `Get-Command -Verb Stop` → `Get-Help Stop-Service` → `Get-Help Stop-Service -Parameter Force`
