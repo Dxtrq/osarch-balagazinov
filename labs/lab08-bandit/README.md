@@ -78,6 +78,3 @@ Made executable with `chmod +x scripts/bandit.sh`; `.gitattributes` keeps it wit
 
 The Bandit login banner asks players not to post spoilers. This README contains what the course requires (the commands and the reasoning) but no passwords, so a reader still has to play every level to log in.
 
-## AI use
-
-Claude (Anthropic), via Claude Code: chose the commands for each level, wrote `bandit.sh`, ran ShellCheck and drafted this README. All logins were done by me pasting the passwords; Claude never typed a password.
