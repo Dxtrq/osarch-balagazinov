@@ -60,4 +60,4 @@ Working folder: `mkdir C:\dojo & cd /d C:\dojo & mkdir evidence` (20:27).
 
 ## AI use
 
-Claude (Anthropic) — He only provided instructions and commands. I executed all the commands myself, manually. on `cmd.exe` in `lab02-windows`.
+Claude (Anthropic), via Claude Code: typed the commands into the guest's Command Prompt (VirtualBox keyboard input), read the help pages with me, and drafted this README. Every command in the table was actually run in `cmd.exe` on `lab02-windows` on 25.11.2026; the evidence files are copied from `C:\dojo\evidence` through a VirtualBox shared folder.
