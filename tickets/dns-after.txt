@@ -1,4 +1,0 @@
-2a00:1450:4001:c25::66 google.com
-2a00:1450:4001:c25::8a google.com
-2a00:1450:4001:c25::65 google.com
-2a00:1450:4001:c25::71 google.com
