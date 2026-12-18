@@ -1,0 +1,3 @@
+# For Madina
+
+The internet itself was working, but both new computers had lost the right way to find websites and shared folders by name: one was asking for directions at an address where nobody answers, and the other had a wrong list of places written into it. We put the first one back to its automatic setting, removed the wrong list from the second, restarted both and checked that the problem did not come back. Websites open by name again on both computers, as they did on Friday — if the shared folder still does not open, or this happens again, tell IT which computer it is and what time it started.
