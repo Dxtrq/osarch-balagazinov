@@ -1,1 +1,0 @@
-10.255.255.1    google.com www.google.com
