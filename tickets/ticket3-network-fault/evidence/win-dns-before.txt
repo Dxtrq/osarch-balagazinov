@@ -1,0 +1,31 @@
+
+Configuration for interface "Ethernet"
+    Statically Configured DNS Servers:    10.255.255.53
+    Register with which suffix:           Primary only
+
+Configuration for interface "Loopback Pseudo-Interface 1"
+    Statically Configured DNS Servers:    None
+    Register with which suffix:           Primary only
+
+*** Request to UnKnown timed-out
+DNS request timed out.
+    timeout was 2 seconds.
+Server:  UnKnown
+Address:  10.255.255.53
+
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+Non-authoritative answer:
+Server:  dns.google
+Address:  8.8.8.8
+
+Name:    google.com
+Addresses:  2a00:1450:400f:802::200e
+	  142.251.143.142
+

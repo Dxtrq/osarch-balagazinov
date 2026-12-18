@@ -1,0 +1,27 @@
+
+Configuration for interface "Ethernet"
+    DNS servers configured through DHCP:  192.168.0.1
+    Register with which suffix:           Primary only
+
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=93ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=82ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=86ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=83ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 82ms, Maximum = 93ms, Average = 86ms
+
+Pinging google.com [173.194.220.100] with 32 bytes of data:
+Reply from 173.194.220.100: bytes=32 time=110ms TTL=128
+Reply from 173.194.220.100: bytes=32 time=109ms TTL=128
+Reply from 173.194.220.100: bytes=32 time=125ms TTL=128
+Reply from 173.194.220.100: bytes=32 time=110ms TTL=128
+
+Ping statistics for 173.194.220.100:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 109ms, Maximum = 125ms, Average = 113ms

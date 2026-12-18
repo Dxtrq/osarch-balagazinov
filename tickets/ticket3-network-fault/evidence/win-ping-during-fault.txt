@@ -1,0 +1,23 @@
+
+Pinging 10.0.2.2 with 32 bytes of data:
+Reply from 10.0.2.2: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.2: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.2: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.2: bytes=32 time<1ms TTL=128
+
+Ping statistics for 10.0.2.2:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=89ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=159ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=87ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=84ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 84ms, Maximum = 159ms, Average = 104ms
+Ping request could not find host google.com. Please check the name and try again.

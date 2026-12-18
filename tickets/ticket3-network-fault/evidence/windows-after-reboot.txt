@@ -1,0 +1,56 @@
+Fri 12/18/2026 
+01:09 PM
+
+Configuration for interface "Ethernet"
+    DNS servers configured through DHCP:  192.168.0.1
+    Register with which suffix:           Primary only
+
+
+Pinging 10.0.2.2 with 32 bytes of data:
+Reply from 10.0.2.2: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.2: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.2: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.2: bytes=32 time<1ms TTL=128
+
+Ping statistics for 10.0.2.2:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Request timed out.
+Reply from 8.8.8.8: bytes=32 time=130ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=95ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=81ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 81ms, Maximum = 130ms, Average = 102ms
+
+Pinging google.com [173.194.220.102] with 32 bytes of data:
+Reply from 173.194.220.102: bytes=32 time=93ms TTL=128
+Reply from 173.194.220.102: bytes=32 time=105ms TTL=128
+Reply from 173.194.220.102: bytes=32 time=94ms TTL=128
+Reply from 173.194.220.102: bytes=32 time=114ms TTL=128
+
+Ping statistics for 173.194.220.102:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 93ms, Maximum = 114ms, Average = 101ms
+Non-authoritative answer:
+Server:  UnKnown
+Address:  192.168.0.1
+
+Name:    google.com
+Addresses:  2a00:1450:4010:c06::66
+	  2a00:1450:4010:c06::8a
+	  2a00:1450:4010:c06::8b
+	  2a00:1450:4010:c06::65
+	  173.194.220.100
+	  173.194.220.101
+	  173.194.220.102
+	  173.194.220.113
+	  173.194.220.138
+	  173.194.220.139
+
