@@ -6,7 +6,7 @@ Dates: 15.11.2026 (run 1), 21.11.2026 (run 2 — full cycle with sha256 proof, W
 
 All evidence files contain the command and its output together. The Linux evidence for run 2 was produced by [scripts/lab04-linux.sh](scripts/lab04-linux.sh), the Windows evidence by [scripts/lab04-windows.ps1](scripts/lab04-windows.ps1); every command in the scripts is printed into the evidence file right above its output.
 
-## Windows side
+## Windows side 
 
 Evidence: [evidence/windows-disk.txt](evidence/windows-disk.txt) — `Get-Disk` and `Get-Volume` before, the three commands, `Get-Disk` / `Get-Partition` / `Get-Volume` after.
 
