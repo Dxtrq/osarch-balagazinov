@@ -18,6 +18,7 @@ Operating System Architecture — Innotech University, Almaty. Semester reposito
 | Lab 9 — PowerShell help scavenger hunt | [labs/lab09-powershell-help](labs/lab09-powershell-help/) | --- |
 | Ticket 1 — VM build document | [tickets/ticket1-vm-build-doc](tickets/ticket1-vm-build-doc/) | --- |
 | Ticket 2 — Office spec | [tickets/ticket2-office-spec](tickets/ticket2-office-spec/) | -- |
+| Ticket 3 — Network fault diagnosis (pair with Alikhan Baimagambet) | [tickets/ticket3-network-fault](tickets/ticket3-network-fault/) | in progress |
 
 ## Use of AI assistants
 
@@ -31,3 +32,4 @@ Operating System Architecture — Innotech University, Almaty. Semester reposito
 | Claude (Anthropic), Claude Code | Lab 9 | Typing the help commands into PowerShell 7 and cmd.exe on the guest, reading the transcript, drafting the README. All paths are in the transcript, no web search. |
 | Claude (Anthropic), Claude Code | Ticket 1 update | Capturing installer screenshots in a temporary VM, rewriting BUILD.md (troubleshooting table, check lines) and section 2 of the README. |
 | Claude (Anthropic), Claude Code | Ticket 2 | Collecting dated prices from shop.kz, drafting the four builds and the README; for the resubmission: taking dated screenshots of every product page, replacing two out-of-stock parts, adding totals to budget.csv, entering the four builds in PCPartPicker (via Claude in Chrome). I checked the reasoning and the totals. |
+| Claude (Anthropic), Claude Code | Ticket 3 (preparation) | Copying `t3-linux.sh` into the Linux guest and recording the before-fault output (I typed the password), taking the snapshot, drafting the README skeleton and section 2 before the diagnosis. The diagnosis itself is ours. |
